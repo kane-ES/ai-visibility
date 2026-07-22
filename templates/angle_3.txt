@@ -4,15 +4,13 @@ Losing AI citations to {competitor_1}
 ---BODY---
 Hey {first_name},
 
-AI search engines prioritize domain trust above almost everything else when generating recommendations.
+AI search leans on domain trust more than almost anything else when it picks which brands to recommend.
 
 {authority_sentence}
 
-As a result, {competitor_1} is pulling ahead and securing the citations for core terms like {terms_phrase}.
+So {competitor_1} keeps taking the citations for terms like {terms_phrase}, and {company} stays off the list.
 
-You've built a great product, but these signals are keeping your brand from showing up as often as it should in AI search.
-
-Want to see the comparison report we ran?
+Want the comparison report we ran?
 
 Best,
 Ralf

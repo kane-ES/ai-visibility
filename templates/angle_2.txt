@@ -4,13 +4,11 @@ Who is ChatGPT recommending for {term_1}?
 ---BODY---
 Hey {first_name},
 
-If a prospect asks ChatGPT or Perplexity about {term_1}, who gets recommended?
+When a prospect asks ChatGPT about {term_1}, {competitor_1} keeps getting recommended and {company} doesn't.
 
-Right now, {competitor_1} is consistently taking those top citations. {authority_sentence}
+{authority_sentence}
 
-While that plays out, competitors are capturing the buyers searching in AI right now.
-
-We pulled a side-by-side view comparing your AI visibility vs. {competitor_1}'s. Open to taking a look?
+We pulled a side-by-side view of your AI visibility vs. {competitor_1}. Want me to send it over?
 
 Best,
 Ralf
