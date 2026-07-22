@@ -1,0 +1,17 @@
+SUBJECTS
+When buyers ask ChatGPT about {term_1}
+{company} is missing from AI buyer searches
+{competitor_1} vs {company} in AI search
+---BODY---
+Hey {first_name},
+
+When a buyer asks ChatGPT or Perplexity for {terms_phrase}, {competitor_1} and {competitor_2} get named. {company} doesn't.
+
+That's active buyers researching your category and never seeing you.
+
+{authority_sentence}
+
+We pulled a quick report showing your exact AI citation gap vs. {competitor_1}. Mind if I send it over?
+
+Best,
+Ralf

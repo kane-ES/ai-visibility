@@ -1,0 +1,19 @@
+# Secrets — never commit
+.env
+
+# Local editor / tool settings
+.claude/
+
+# Python
+__pycache__/
+*.pyc
+
+# Client / run data — domains, captures, generated hooks
+input/*.csv
+output/
+worklists/
+screenshots/
+*.checkpoint
+
+# Keep the example input so the repo is runnable
+!input/example_domains.csv

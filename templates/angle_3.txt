@@ -1,0 +1,18 @@
+SUBJECTS
+{company}'s AI visibility vs. {competitor_1}
+Losing AI citations to {competitor_1}
+---BODY---
+Hey {first_name},
+
+AI search engines prioritize domain trust above almost everything else when generating recommendations.
+
+{authority_sentence}
+
+As a result, {competitor_1} is pulling ahead and securing the citations for core terms like {terms_phrase}.
+
+You've built a great product, but these signals are keeping your brand from showing up as often as it should in AI search.
+
+Want to see the comparison report we ran?
+
+Best,
+Ralf
